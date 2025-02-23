@@ -1,0 +1,19 @@
+[33mcommit 933c777e1106cd28472a412ff7948bf8f4fc14b1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: whassasnehl@gmail.com <whassasnehl@gmail.com>
+Date:   Sun Feb 23 13:40:37 2025 +0200
+
+    Revert "initial commit 02"
+    
+    This reverts commit e172a7276d78e1c7dc8e49fa88ae0cf77ced8766.
+
+[33mcommit e172a7276d78e1c7dc8e49fa88ae0cf77ced8766[m
+Author: whassasnehl@gmail.com <whassasnehl@gmail.com>
+Date:   Sun Feb 23 13:24:47 2025 +0200
+
+    initial commit 02
+
+[33mcommit cea0256d53f48ed99b2481c3490e7e546c03c702[m
+Author: whassasnehl@gmail.com <whassasnehl@gmail.com>
+Date:   Sun Feb 23 12:57:53 2025 +0200
+
+    initial commit 01
